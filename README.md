@@ -4,7 +4,7 @@
 (KDD 2025)**，并在 ReChorus 提供的 `Grocery_and_Gourmet_Food` 与
 `ml-1m` 两个数据集上，与 `KDA`、`SLRCPlus`、`CFKG` 进行统一协议对比。
 
-小组编号：13  成员：李源尚、黄冠霖。
+小组编号：13 成员：李源尚、黄冠霖
 
 代码仓库：<https://github.com/W-2345/LightKG-ReChorus>
 
